@@ -23,7 +23,7 @@ The project structure is reminiscent of the standard Maven project structure.�
 │		├── NeverpileEureka.java	                - Spring start class.
 │		└── configuration/				- Configuration package.
 │			├── GlobalAuthenticationConfig.java	- Server authentication configuration.
-|           └── SecurityConfig.java				- Server security configuration.
+|			└── SecurityConfig.java			- Server security configuration.
 └── src/main/resources/						- Static project resources.
     └── application.yml						- neverpile eureka configuration file.
 ```
