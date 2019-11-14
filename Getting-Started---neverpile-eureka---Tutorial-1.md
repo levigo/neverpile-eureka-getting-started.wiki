@@ -242,34 +242,37 @@ The server can be started, by executing the main class `NeverpileEureka` - inclu
 
 To start up the Application, a new  **Run Configuration** is needed. Under the **Run** > **Edit Configurations...** menu the **Run/Debug Configurations...** menu can be opened. Here you can add a new **Spring Boot** Configuration by pressing the **+**-sign:
 
-![](https://levigo.de/info/download/attachments/110565949/intellij-spring-run-config-0.png?version=1&modificationDate=1568800180307&api=v2)
+![](https://user-images.githubusercontent.com/21142074/68842678-0f1c6880-06c7-11ea-98f5-feed312a1fe1.png)
 
 The configuration is mainly pre-configured  and should look like this:
 
-![](https://levigo.de/info/download/attachments/110565949/intelliJ_%20run%20configuration.PNG?version=2&modificationDate=1568801041187&api=v2)
+![](https://user-images.githubusercontent.com/21142074/68842668-0a57b480-06c7-11ea-91e7-6b39b9f81b07.PNG)
 
 Make sure that the following settings are configured properly:
 
-Main class: com.neverpile.eureka.server.NeverpileEureka
-classpath: neverpile-eureka-tutorial-01
-Working directory: $MODULE_WORKING_DIR$
+**Main class**: com.neverpile.eureka.server.NeverpileEureka
+**classpath**: neverpile-eureka-tutorial-01
+**Working directory**: $MODULE_WORKING_DIR$
 
-The newly created configuration can be accessed through the Run > Run menu to start the application.
+The newly created configuration can be accessed through the **Run** > **Run** menu to start the application.
 </details>
 
 ### 4.b With command line
 Start a maven build for the project:
-
+```
 mvn clean install
+```
 When the build has finished successfully an executable war file will be created in the target folder in the project root directory. 
 
 This file can now be used to start the server through the command line:
-
+```
 java -jar neverpile-eureka-tutorial-01-1.0-SNAPSHOT.war
+```
+
 ## 5. Finish
 With the server running you can now access neverpile eureka through your browser at:
 
-http://localhost:8080 - landing page
+[http://localhost:8080](http://localhost:8080) - landing page
 
-http://localhost:8080/swagger-ui.html - swagger UI
+[http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html) - swagger UI
 
