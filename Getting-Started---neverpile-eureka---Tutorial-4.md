@@ -36,10 +36,10 @@ neverpile-eureka:
 
 This added configuration is the only change needed on the main project.
 
-4 JWT Implementation
+## 4 JWT Implementation
 For a more detailed Guide on how to set up JWT, take a look at this Tutorial: [Getting Started - jadice web toolkit](https://levigo.de/info/display/JKB/Getting+Started+-+jadice+web+toolkit) and [Getting Started - jadice web toolkit mit Spring Boot](https://levigo.de/info/display/JKB/Getting+Started+-+jadice+web+toolkit+mit+Spring+Boot).
 
-4.1 Project structure
+### 4.1 Project structure
 We take the aforementioned tutorial project as a base and add a Javascript API to send a command to the JWT.
 ```
 ├── pom.xml						- Project Maven pom file.
