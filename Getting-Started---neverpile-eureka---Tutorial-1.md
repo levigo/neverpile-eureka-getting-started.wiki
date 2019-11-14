@@ -50,6 +50,9 @@ neverpile-eureka-client-webjar - web server landing page.
 
 
 The complete pom.xml file:
+<details>
+  <summary>Click to expand!</summary>
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -125,6 +128,7 @@ The complete pom.xml file:
   </build>
 </project>
 ```
+</details>
 ### 3.2 Project entry point
 The server is set up as a spring boot application and therefore needs to be annotated with `@SpringBootApplication`.  This annotation sets up this class as an entry point for spring boot.
 
