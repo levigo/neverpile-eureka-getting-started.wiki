@@ -1,4 +1,4 @@
-**IMPORTANT:** This tutorial is made for the use with the commertial product [Jadice Web Toolkit (JWT)]
+**IMPORTANT:** This tutorial is made for the use with the commertial product [Jadice Web Toolkit (JWT)](https://jadice.com/produkte/web-toolkit/)
 
 
 (https://jadice.com/produkte/web-toolkit/)  
