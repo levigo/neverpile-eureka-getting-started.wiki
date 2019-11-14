@@ -30,9 +30,9 @@ neverpile-eureka:
     patterns: "/**"
 ```
 
-| Configuration key                                                                                                              | Value                                     | Description                                                                                                                                 |
-|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| neverpile-eureka.pre-signed-urls.enabled neverpile-eureka.pre-signed-urls.secret-key neverpile-eureka.pre-signed-urls.patterns | true<br/> "Not#So%Secret"<br/> "/**"<br/> | enables pre-signed URL functionality. exemplary secret key for signing the URLs. the pattern for URL matching to enable pre-signed URLs on. |
+| Configuration key                                                                                                                        | Value                                | Description                                                                                                                                           |
+|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| neverpile-eureka.pre-signed-urls.enabled<br/> neverpile-eureka.pre-signed-urls.secret-key<br/> neverpile-eureka.pre-signed-urls.patterns | true<br/> "Not#So%Secret"<br/> "/**" | enables pre-signed URL functionality.<br/> exemplary secret key for signing the URLs.<br/> the pattern for URL matching to enable pre-signed URLs on. |
 
 This added configuration is the only change needed on the main project.
 
