@@ -143,7 +143,7 @@ For applications without OAuth 2 flow support, neverpile eureka can generate pre
 To get a PSU on a resource we have two different methods:
 
 1. Call the resource like normal with an authenticated request and add `?X-NPE-PSU-Duration=<DURATION>` as a URL parameter. The request-response will be the PSU as plain text.
-If you are unable to send an authenticated request you can pass the credentials via URL parameters like: 
+2. If you are unable to send an authenticated request you can pass the credentials via URL parameters like: 
 `?X-NPE-PSU-Credential=<ENC_AUTHORIZATION>
 &X-NPE-PSU-Signature=<SIGNATURE>
 &X-NPE-PSU-Date=<TIMESTAMP>
