@@ -4,9 +4,7 @@ The goal of this tutorial is to set up neverpile eureka on a local host to try o
 JDK 1.8+ installed with JAVA_HOME configured appropriately
 Apache Maven 3.5+
 ## 2. Installation
-1. Clone the git repository: 
-
-
+Clone the git repository: 
 
 git clone https://github.com/levigo/neverpile-eureka-getting-started.git
 
