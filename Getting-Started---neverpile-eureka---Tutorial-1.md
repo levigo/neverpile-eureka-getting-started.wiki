@@ -1,8 +1,8 @@
 The goal of this tutorial is to set up neverpile eureka on a local host to try out the provided API and set up for further development.
 
 ## 1. Prerequisites
-JDK 1.8+ installed with JAVA_HOME configured appropriately
-Apache Maven 3.5+
+JDK 1.8+ installed with JAVA_HOME configured appropriately  
+Apache Maven 3.5+  
 ## 2. Installation
 Clone the git repository: 
 
