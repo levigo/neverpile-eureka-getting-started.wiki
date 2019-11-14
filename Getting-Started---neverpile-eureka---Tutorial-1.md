@@ -39,14 +39,14 @@ To include neverpile eureka in your application we recommend the usage of a mave
 ```
 This starter dependency includes:
 
-- *neverpile-eureka-core* - core functionality of neverpile eureka.
-- *neverpile-eureka-bridge-storage-filesystem* - datastore implementation using the native filesystem.
-- *neverpile-eureka-security-oauth2* - oauth2 authentication implementation.
-- *neverpile-eureka-authorization* - neverpile eureka policy authorization.
-- *neverpile-eureka-search-elastic* - elasticsearch index implementation.
-- *neverpile-eureka-plugin-metadata* - document metadata support. 
-- *neverpile-eureka-plugin-audit* - document audit support.
-- *neverpile-eureka-client-webjar* - web server landing page.
+- **neverpile-eureka-core** - core functionality of neverpile eureka.
+- **neverpile-eureka-bridge-storage-filesystem** - datastore implementation using the native filesystem.
+- **neverpile-eureka-security-oauth2** - oauth2 authentication implementation.
+- **neverpile-eureka-authorization** - neverpile eureka policy authorization.
+- **neverpile-eureka-search-elastic** - elasticsearch index implementation.
+- **neverpile-eureka-plugin-metadata** - document metadata support. 
+- **neverpile-eureka-plugin-audit** - document audit support.
+- **neverpile-eureka-client-webjar** - web server landing page.
 
 The complete pom.xml file:
 <details>
