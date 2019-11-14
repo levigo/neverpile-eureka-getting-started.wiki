@@ -8,7 +8,7 @@ Apache Maven 3.5+
 
 
 
-git clone https://neverpile-eureka-getting-started.git
+git clone https://github.com/levigo/neverpile-eureka-getting-started.git
 
 Alternatively, download and extract the repository from here.
 
