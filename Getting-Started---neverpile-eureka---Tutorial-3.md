@@ -1,4 +1,4 @@
-This tutorial is a successor to tutorial 2 and aims to provide insight into development with neverpile eureka. We expand the core functionality of neverpile eureka by implementing our own Plugin. This will give insight on how to add specific functionality beyond the core features.
+This tutorial is a successor to [tutorial 2](Getting-Started---neverpile-eureka---Tutorial-2) and aims to provide insight into development with neverpile eureka. We expand the core functionality of neverpile eureka by implementing our own Plugin. This will give insight on how to add specific functionality beyond the core features.
 
 ## 1. Prerequisites
 
