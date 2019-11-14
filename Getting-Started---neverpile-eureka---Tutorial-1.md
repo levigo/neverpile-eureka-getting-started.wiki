@@ -5,15 +5,15 @@ JDK 1.8+ installed with JAVA_HOME configured appropriately
 Apache Maven 3.5+  
 ## 2. Installation
 Clone the git repository: 
-
+```
 git clone https://github.com/levigo/neverpile-eureka-getting-started.git
-
+```
 Alternatively, download and extract the repository from [here](https://github.com/levigo/neverpile-eureka-getting-started/archive/master.zip).
 
 ## 3. Project structure:
 Subject to this tutorial is the module `neverpile-eureka-tutorial-01`.
 
-The project structure is reminiscent of the standard Maven project structure. Our project structure for the following tutorial is laid out as follows:
+The project structure is reminiscent of the [standard Maven project structure](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html). Our project structure for the following tutorial is laid out as follows:
 ```
 ├── pom.xml							- Project Maven pom file.
 ├── src/main/java/						- Project Java source directory.
@@ -39,19 +39,18 @@ To include neverpile eureka in your application we recommend the usage of a mave
 ```
 This starter dependency includes:
 
-neverpile-eureka-core - core functionality of neverpile eureka.
-neverpile-eureka-bridge-storage-filesystem - datastore implementation using the native filesystem.
-neverpile-eureka-security-oauth2 - oauth2 authentication implementation.
-neverpile-eureka-authorization - neverpile eureka policy authorization.
-neverpile-eureka-search-elastic - elasticsearch index implementation.
-neverpile-eureka-plugin-metadata - document metadata support. 
-neverpile-eureka-plugin-audit - document audit support.
-neverpile-eureka-client-webjar - web server landing page.
-
+- *neverpile-eureka-core* - core functionality of neverpile eureka.
+- *neverpile-eureka-bridge-storage-filesystem* - datastore implementation using the native filesystem.
+- *neverpile-eureka-security-oauth2* - oauth2 authentication implementation.
+- *neverpile-eureka-authorization* - neverpile eureka policy authorization.
+- *neverpile-eureka-search-elastic* - elasticsearch index implementation.
+- *neverpile-eureka-plugin-metadata* - document metadata support. 
+- *neverpile-eureka-plugin-audit* - document audit support.
+- *neverpile-eureka-client-webjar* - web server landing page.
 
 The complete pom.xml file:
 <details>
-  <summary>Click to expand!</summary>
+  <summary>pom.xml</summary>
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -129,12 +128,13 @@ The complete pom.xml file:
 </project>
 ```
 </details>
+
 ### 3.2 Project entry point
-The server is set up as a spring boot application and therefore needs to be annotated with `@SpringBootApplication`.  This annotation sets up this class as an entry point for spring boot.
+The server is set up as a spring boot application and therefore needs to be annotated with [`@SpringBootApplication`](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-using-springbootapplication-annotation.html).  This annotation sets up this class as an entry point for spring boot.
 
 To enable neverpile eureka on your application annotate the class with `@EnableNeverpileEurekaSpringApplication` to set up all included neverpile modules.
 
-For this tutorial, we enable swagger with the annotation `@EnableSwagger2` for an easy way to explore the neverpile eureka API and read up on the included documentation.
+For this tutorial, we enable [swagger](https://swagger.io/) with the annotation `@EnableSwagger2` for an easy way to explore the neverpile eureka API and read up on the included documentation.
 ```JAVA
 @EnableSwagger2
 @SpringBootApplication
@@ -147,8 +147,8 @@ public class NeverpileEureka {
 }
 ```
 ### 3.3 Configuration
-The SecurityConfig extends Springs `WebSecurityConfigurerAdapter` and manages endpoint security. 
-For most security features we use the default behavior defined by Spring Security. (See here)
+The SecurityConfig extends Springs [`WebSecurityConfigurerAdapter`](https://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/#oauth2login-provide-websecurityconfigureradapter) and manages endpoint security.  
+For most security features we use the default behavior defined by Spring Security. (See [here](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/config/annotation/web/builders/HttpSecurity.html))  
 In this tutorial, we configure all endpoints with the `/api/` prefix to require an authenticated user.
 ```JAVA
 @Configuration
@@ -175,7 +175,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
   }
 }
 ```
-The GlobalAuthenticationConfig extends Springs `GlobalAuthenticationConfigurerAdapter` and manages client authentication.
+The GlobalAuthenticationConfig extends Springs [`GlobalAuthenticationConfigurerAdapter`](https://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/#jc-authentication) and manages client authentication.
 
 For this tutorial, we use a simple in-memory authentication enabling an admin and standard user with password and roles.
 ```JAVA
@@ -236,15 +236,17 @@ neverpile-eureka:
 ### 4.a With IDE
 The server can be started, by executing the main class `NeverpileEureka` - including the main method.
 
-To start up the Application, a new  Run Configuration is needed. Under the Run > Edit Configurations... menu the Run/Debug Configurations... menu can be opened. Here you can add a new Spring Boot Configuration by pressing the +-sign:
+<details>
+  <summary>Start with IntelliJ</summary>
+  
 
+To start up the Application, a new  **Run Configuration** is needed. Under the **Run** > **Edit Configurations...** menu the **Run/Debug Configurations...** menu can be opened. Here you can add a new **Spring Boot** Configuration by pressing the **+**-sign:
 
-
-
+![](https://levigo.de/info/download/attachments/110565949/intellij-spring-run-config-0.png?version=1&modificationDate=1568800180307&api=v2)
 
 The configuration is mainly pre-configured  and should look like this:
 
-
+![](https://levigo.de/info/download/attachments/110565949/intelliJ_%20run%20configuration.PNG?version=2&modificationDate=1568801041187&api=v2)
 
 Make sure that the following settings are configured properly:
 
@@ -253,6 +255,7 @@ classpath: neverpile-eureka-tutorial-01
 Working directory: $MODULE_WORKING_DIR$
 
 The newly created configuration can be accessed through the Run > Run menu to start the application.
+</details>
 
 ### 4.b With command line
 Start a maven build for the project:
