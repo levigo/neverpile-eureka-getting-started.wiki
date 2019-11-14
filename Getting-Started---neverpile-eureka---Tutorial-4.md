@@ -1,7 +1,7 @@
 **IMPORTANT:** This tutorial is made for the use with the commertial product [Jadice Web Toolkit (JWT)](https://jadice.com/produkte/web-toolkit/)
 
 
-(https://jadice.com/produkte/web-toolkit/)  
+
 This tutorial is a successor to [tutorial 3](Getting-Started---neverpile-eureka---Tutorial-3) and aims to provide insight into development integration of the [Jadice Web Toolkit (JWT)](https://jadice.com/produkte/web-toolkit/) based on [google web toolkit (GWT)](http://www.gwtproject.org/) and usage of pre-signed URLs (PSU).
 
 ## 1. Prerequisites
