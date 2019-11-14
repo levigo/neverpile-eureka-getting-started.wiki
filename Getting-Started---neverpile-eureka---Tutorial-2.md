@@ -1,4 +1,4 @@
-This tutorial is a successor to tutorial 1 and aims to expand your neverpile eureka instance to support communication with a spring boot admin instance and enable health and performance monitoring.
+This tutorial is a successor to [tutorial 1](Getting-Started---neverpile-eureka---Tutorial-1) and aims to expand your neverpile eureka instance to support communication with a spring boot admin instance and enable health and performance monitoring.
 
 ## 1. Prerequisites
 JDK 1.8+ installed with JAVA_HOME configured appropriately  
