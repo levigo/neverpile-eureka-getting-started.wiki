@@ -14,8 +14,6 @@ git clone https://github.com/levigo/neverpile-eureka-getting-started.git
 ```
 Alternatively, download and extract the repository from [here](https://github.com/levigo/neverpile-eureka-getting-started/archive/master.zip).
 
-Alternatively, download and extract the repository from here.
-
 ## 3. Project structure:
 Subject to this tutorial is the module `neverpile-eureka-tutorial-04` and `jwt`.
 
