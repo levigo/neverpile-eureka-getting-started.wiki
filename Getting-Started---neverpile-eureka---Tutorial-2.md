@@ -131,7 +131,7 @@ The credentials of this user will be passed to the spring boot admin server at s
 
 ```JAVA
 @Configuration
-@AutoConfigureAfter(SecurityConfig.class)
+@Order(99)
 public class SpringBootAdminSecurityConfig extends WebSecurityConfigurerAdapter implements MetadataContributor {
   private static final String SBA_USER_NAME = "spring-boot-admin";
 
@@ -185,8 +185,7 @@ public class SpringBootAdminSecurityConfig extends WebSecurityConfigurerAdapter 
 
 **getMetadata()**: define the metadata with the user credentials to be sent to spring boot admin when registering as a new application.
 
-Note: this configuration file has a `@AutoConfigureAfter(SecurityConfig.class)` annotation defined. This ensures this configuration to have precedence over `SecurityConfig` described in tutorial 1.
-
+Note: This configuration file has a \@Order of 99 defined. This ensures this configuration to have precedence over SecurityConfig described in tutorial 1, which has an inherited order number of 100. (Higher values are interpreted as a lower priority.)
 At last we have to configure some properties in the application.yml configuration file:
 ```YML
 spring:
