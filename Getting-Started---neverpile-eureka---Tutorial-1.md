@@ -207,11 +207,6 @@ neverpile-eureka:
 
   wal:
     directory: ${neverpile-eureka.data-path}/wal
-
-  oauth2:
-    embedded-authorization-server:
-      enabled: true
-      key: "Signing§Key"
 ```
 
 | Configuration key                                                                                        | Value                                 | Description                                                                                              |
@@ -221,7 +216,6 @@ neverpile-eureka:
 | neverpile-eureka.data-path                                                                               | data                                  | Directory (./data) for lacal application data to be stored.                                              |
 | bridge.storage.filesystem.rootPath                                                                       | ${neverpile-eureka.data-path}/objects | Directory (./data/objects) for local documemt store.                                                     |
 | wal.directory                                                                                            | ${neverpile-eureka.data-path}/wal     | Directory (./data/wal) for local transaction logs.                                                       |
-| oauth2.embedded-authorization-server.enabled oauth2.embedded-authorization-server.enabled.key            | true "Signing§Key"                    | Enable OAuth2 and set some encryption key. Exemplary key to be replaced.                                 |
 
 ## 4. Run the server
 ### 4.a With IDE
