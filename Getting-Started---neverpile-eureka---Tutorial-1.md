@@ -161,16 +161,11 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
   @Override
   public void configure(final HttpSecurity http) throws Exception {
     http
-      .addFilter(new WebAsyncManagerIntegrationFilter())
-      .securityContext() // Sets up management of the SecurityContext on the SecurityContextHolder between request's.
-      .and().headers() // Adds the Security headers to the response.
-      .and().exceptionHandling() // Allows configuring exception handling.
-      .and().sessionManagement() //Allows configuring of Session Management.
-      .and().requestCache() // Allows configuring the Request Cache.
-      .and().anonymous() // Allows configuring how an anonymous user is represented.
-      .and().authorizeRequests() // Allows restricting access based upon the HttpServletRequest using
-        .antMatchers("/api/**") // List of path patterns with any http method
-          .authenticated() // Specify that URLs are allowed by any authenticated user.
+        .csrf().disable() // Disable CSRF
+        .httpBasic() // Enable basicAuth
+        .and().authorizeRequests() // Allows restricting access based upon the HttpServletRequest using
+          .antMatchers("/api/**") // List of path patterns with any http method
+            .authenticated() // Specify that URLs are allowed by any authenticated user.
     ;
   }
 }
