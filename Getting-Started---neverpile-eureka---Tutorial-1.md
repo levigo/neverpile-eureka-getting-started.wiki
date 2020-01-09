@@ -132,8 +132,6 @@ The complete pom.xml file:
 The server is set up as a spring boot application and therefore needs to be annotated with [`@SpringBootApplication`](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-using-springbootapplication-annotation.html).  This annotation sets up this class as an entry point for spring boot.
 
 To enable neverpile eureka on your application annotate the class with `@EnableNeverpileEurekaSpringApplication` to set up all included neverpile modules.
-
-For this tutorial, we enable [swagger](https://swagger.io/) with the annotation `@EnableSwagger2` for an easy way to explore the neverpile eureka API and read up on the included documentation.
 ```JAVA
 @SpringBootApplication
 @EnableNeverpileEurekaSpringApplication
