@@ -136,7 +136,6 @@ To enable neverpile eureka on your application annotate the class with `@EnableN
 
 For this tutorial, we enable [swagger](https://swagger.io/) with the annotation `@EnableSwagger2` for an easy way to explore the neverpile eureka API and read up on the included documentation.
 ```JAVA
-@EnableSwagger2
 @SpringBootApplication
 @EnableNeverpileEurekaSpringApplication
 public class NeverpileEureka {
