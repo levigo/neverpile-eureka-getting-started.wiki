@@ -265,5 +265,5 @@ With the server running you can now access neverpile eureka through your browser
 
 [http://localhost:8080](http://localhost:8080) - landing page
 
-[http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html) - swagger UI
+[http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui/index.html) - swagger UI
 
