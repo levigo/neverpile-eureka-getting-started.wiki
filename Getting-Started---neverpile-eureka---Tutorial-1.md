@@ -41,7 +41,6 @@ This starter dependency includes:
 
 - **neverpile-eureka-core** - core functionality of neverpile eureka.
 - **neverpile-eureka-bridge-storage-filesystem** - datastore implementation using the native filesystem.
-- **neverpile-eureka-security-oauth2** - oauth2 authentication implementation.
 - **neverpile-eureka-authorization** - neverpile eureka policy authorization.
 - **neverpile-eureka-search-elastic** - elasticsearch index implementation.
 - **neverpile-eureka-plugin-metadata** - document metadata support. 
