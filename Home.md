@@ -1,5 +1,5 @@
-Erste Schritte mit neverpile eureka
-Sie suchen einen einfachen und praxisnahen Einstieg in die Entwicklung mit neverpile eureka? Auf den folgenden Getting-Started-Seiten finden Sie Informationen, wie Sie Ihr erstes Projekt anlegen, um dann Schritt für Schritt Konzepte und Funktionen kennenzulernen:
+# First steps with neverpile eureka
+The easiest way to get started delevoping with neverpile eureka is to follow the tutorials below. They start of very simple, letting you see the forest despite the trees, then gradually build upon that foundation, letting you learn about concepts and functions as you go.
 
 [Getting Started - neverpile eureka - Tutorial 1](Getting-Started---neverpile-eureka---Tutorial-1)
 
